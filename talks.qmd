@@ -7,13 +7,6 @@ page-layout: full   # wide two-column layout, see .labelled in custom.scss
 
 <!-- Lists copied from the CV (Invited Talks, Presentation Awards). Keep newest first. -->
 
-## Recorded
-
-**Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies**
-(with Marcus C. de Goffau). Microbiome Virtual International Forum, 2023. *Best Selected Talk Award.*
-
-{{< video https://www.youtube.com/watch?v=-08KhFu47DE title="Questioning the fetal microbiome, MVIF 2023" >}}
-
 ## Podcasts
 
 - **[Questioning the existence of a fetal microbiome](https://isappscience.org/episode-19-fetal-microbiome/).**
@@ -79,5 +72,12 @@ page-layout: full   # wide two-column layout, see .labelled in custom.scss
 - **Maternal diet-induced obesity is associated with altered fetal gut development.** Poster
   presentation, Faculty of Health Science Research Plenary, McMaster University, Hamilton, ON, 2017.
   *Excellence in Poster Presentation Award.*
+
+## Recorded talks
+
+**Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies**
+(with Marcus C. de Goffau). Microbiome Virtual International Forum, 2023. *Best Selected Talk Award.*
+
+{{< video https://www.youtube.com/watch?v=-08KhFu47DE title="Questioning the fetal microbiome, MVIF 2023" >}}
 
 :::
