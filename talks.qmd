@@ -14,8 +14,10 @@ page-layout: full   # wide two-column layout, see .labelled in custom.scss
 
 {{< video https://www.youtube.com/watch?v=-08KhFu47DE title="Questioning the fetal microbiome, MVIF 2023" >}}
 
-**Podcast:** [Questioning the existence of a fetal microbiome](https://isappscience.org/episode-19-fetal-microbiome/).
-The Science, Microbes & Health Podcast, Episode 19, 2023.
+## Podcasts
+
+- **[Questioning the existence of a fetal microbiome](https://isappscience.org/episode-19-fetal-microbiome/).**
+  The Science, Microbes & Health Podcast (ISAPP), Episode 19, 2023.
 
 ## Invited talks
 
